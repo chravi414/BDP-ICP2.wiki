@@ -1,4 +1,4 @@
-Welcome to the BDP-ICP2 wiki!
+## Welcome to the BDP-ICP2 Word Count using Hadoop Map Reduce wiki!
 
 ### Task 1 : Counting the frequency of words in the given input with MapReduce algorithm
 
